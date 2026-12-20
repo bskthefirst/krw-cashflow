@@ -1,14 +1,14 @@
 {
-  "asOf": "2026-12-19T20:24:00.214Z",
-  "usdKrw": 1343.957739,
+  "asOf": "2026-12-20T06:44:42.604Z",
+  "usdKrw": 1342.842251,
   "quotes": {
     "GPIX": {
       "usd": 52.77,
-      "krwPerShare": 70920.64988703
+      "krwPerShare": 70861.78558527
     },
     "GPIQ": {
       "usd": 52.5,
-      "krwPerShare": 70557.7812975
+      "krwPerShare": 70499.2181775
     }
   },
   "meta": {
